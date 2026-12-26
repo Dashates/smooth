@@ -1,0 +1,12 @@
+packages:
+  - packages/*
+  - docs
+  - docs-vitepress
+ignoredBuiltDependencies:
+  - core-js
+  - protobufjs
+
+onlyBuiltDependencies:
+  - electron
+  - electron-winstaller
+  - esbuild
